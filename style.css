@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Georgia", serif;
+}
+
+body {
+  background: #fff;
+  color: #000;
+}
+
+/* HEADER */
+.header {
+  background: #9a9a9a;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #000;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #555, #000);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+  gap: 40px;
+}
+
+.hero-text {
+  max-width: 800px;
+}
+
+.hero-text h1 {
+  font-size: clamp(32px, 5vw, 50px);
+}
+
+.hero-text h3 {
+  margin: 10px 0;
+  font-weight: normal;
+  font-size: clamp(18px, 3vw, 30px);
+}
+
+.hero-text p {
+  margin: 20px 0;
+  font-size: clamp(14px, 2.5vw, 18px);
+  line-height: 1.6;
+}
+
+.btn {
+  background: #bdbdbd;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: #000;
+  text-decoration: none;
+}
+
+/* FOTO */
+.hero-img img {
+  width: 280px;
+  border-radius: 30px;
+}
+
+/* TITULOS GERAIS */
+h2 {
+  font-size: clamp(22px, 4vw, 32px);
+  margin-bottom: 30px;
+}
+
+/* SOBRE */
+.sobre {
+  padding: 60px 80px;
+}
+
+.sobre-box {
+  background: #9e9e9e;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  font-size: clamp(14px, 2.5vw, 16px);
+  line-height: 1.6;
+}
+
+/* SKILLS */
+.skills {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+  gap: 80px;
+}
+
+.skills h3 {
+  font-size: clamp(18px, 3vw, 22px);
+  margin-bottom: 10px;
+}
+
+.skills li {
+  font-size: clamp(14px, 2.5vw, 16px);
+  line-height: 1.6;
+}
+
+/* PROJETOS */
+.projetos {
+  padding: 60px 80px;
+}
+
+.card {
+  background: #9e9e9e;
+  padding: 25px;
+  margin: 25px 0;
+  border-radius: 15px;
+}
+
+.card h4 {
+  margin-bottom: 10px;
+}
+
+/* CONTATO */
+.contato {
+  background: linear-gradient(#888, #d3d3d3);
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.email {
+  margin: 10px 0 30px;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.social a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #000;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .hero-img img {
+    width: 200px;
+  }
+
+  .sobre,
+  .projetos {
+    padding: 40px 20px;
+  }
+
+  .skills {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
